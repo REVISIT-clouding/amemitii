@@ -5,17 +5,7 @@ import { supabase } from "@/lib/supabase/client";
 import { useRouter, useParams } from "next/navigation";
 
 /* ---------- dashboard configuration ---------- */
-const NAV = [
-  "Overview",
-  "AI Makeover",
-  "My Library",
-  "Landing Page",
-  "My Designs",
-  "Leads",
-  "Branding",
-  "Subscription",
-  "Settings",
-];
+const NAV = ["Overview", "My Library", "Landing Page", "Subscription", "Settings"];
 
 const TABS = ["Design Projects", "Furniture", "Inspiration", "Colour Palettes", "Others"];
 const TAGS = ["", "HOT", "NEW", "SALE"];
